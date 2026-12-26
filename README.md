@@ -1,5 +1,7 @@
 # 云渡 · YunDu
 
+![云渡 · 跨端传输、断点续传、浏览器接收](docs/cover.png)
+
 跨设备文件传输工具。让电脑和手机之间传输文件更方便，也让接收方可以通过浏览器下载。
 
 [下载 Windows / Android 测试版](https://github.com/PAYANG1010/YunDu/releases)
