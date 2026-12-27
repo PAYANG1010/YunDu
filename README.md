@@ -6,6 +6,8 @@
 
 [下载 Windows / Android 测试版](https://github.com/PAYANG1010/YunDu/releases)
 
+**QQ 群：1138834984**（用户交流、使用答疑与 Bug 反馈）
+
 ## 主要功能
 - 发送、接收两种模式；接收方支持浏览器访问共享文件。
 - 结合 Tailscale 组建私人网络；使用自己的账号与连接设置。
